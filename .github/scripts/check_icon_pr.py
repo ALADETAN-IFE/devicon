@@ -8,6 +8,8 @@ from pathlib import Path
 from build_assets import filehandler, arg_getters, util
 
 
+import utils.transport
+import utils.session
 def main():
     """
     Check the quality of the svgs IF this is an icon PR. Else, does nothing.
